@@ -35,7 +35,7 @@
  
 | 프로젝트 | 소개 | 담당 · 기여 |
 |---|---|---|
-| **[NURA](https://github.com/likelion-hackathon-nura/backend)** <br/> 멋사 중앙해커톤 | 얼굴 사진으로 피부 상태를 분석해 피부 루틴을 제공하는 AI 서비스 | **Backend** · 피부 분석 비전 모델로 이미지를 먼저 처리한 뒤 결과만 LLM에 전달하도록 설계해 응답 속도 개선 · 토큰 사용량 절감 |
+| **[NURA](https://github.com/likelion-hackathon-nura/backend)**  | 얼굴 사진으로 피부 상태를 분석해 피부 루틴을 제공하는 AI 서비스 | **Backend** · 피부 분석 비전 모델로 이미지를 먼저 처리한 뒤 결과만 LLM에 전달하도록 설계해 응답 속도 개선 · 토큰 사용량 절감 |
 | **[Moa](https://github.com/Line4-Likelion/Moa_BE)** | 스크린샷을 스와이프로 분류하고 실천까지 관리하는 앱 | **Backend** · OCR(Google Cloud Vision) + LLM 기반 AI 분석·카테고리 분류 API, 마감기한 추출, GitHub Actions 배포 파이프라인 구축 |
 | **[SUNGSHIN FIND](https://github.com/sungshin-find/SUNGSHIN-_FIND)** | 성신여대 학생 전용 분실물 매칭 플랫폼 | **Frontend / DevOps** · React 프론트엔드, Jenkins CI/CD 파이프라인 직접 구축, Docker · Kubernetes 배포 |
 | **[FootPrint](https://github.com/GOGUMAUU/FootPrint_Back)** | 지도 위에 방명록을 남기는 위치 기반 앱 | **Android + Backend** · 카카오맵 SDK 연동, 위치 기반 방명록 조회 · 거리 계산 API, GCP 배포 |
