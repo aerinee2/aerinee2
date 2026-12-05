@@ -1,11 +1,8 @@
 ## 예리니입니다 👋
  
-성신여자대학교 컴퓨터공학과 3학년 **윤예린**입니다.
-백엔드 개발에서 출발해 **클라우드 · 배포 · 인프라**까지 서비스를 끝까지 책임지는 개발자를 목표로 하고 있어요.
- 
-- 🦁 멋쟁이사자처럼 성신여대 14기 백엔드 파트
-- ☁️ 요즘 관심사: Docker · Kubernetes · CI/CD · GCP
-- 🌱 "일단 돌아가게, 그다음 빠르고 싸게"
+성신여자대학교 컴퓨터공학과 **윤예린**입니다.
+백엔드 개발에서 출발해 **클라우드 · 배포 · 인프라**까지 서비스를 끝까지 책임지는 개발자를 목표로 하고 있습니다
+
  
 <br/>
  
@@ -17,7 +14,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django%20REST-092E20?style=flat-square&logo=django&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
  
 **Infra / DevOps**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
